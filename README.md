@@ -1,5 +1,5 @@
 <p align="center">
-  <h1>Oiii eu sou a Michelle, apaixonada por programação e tecnologia!</h1>
+  <h1>Oiii eu sou a Michelle,estudante de programação e tecnologia!</h1>
 </p>  
   
 <div>
